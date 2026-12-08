@@ -1,7 +1,6 @@
 ---
 title: "Introduction to ECLIPSE"
-subtitle: "ECLIPSE: Enhanced CLonotypic Inference via Prediction of 
-Single-cell Expression"
+subtitle: "ECLIPSE: Enhanced CLonotypic Inference via Prediction of Single-cell Expression"
 author:
 - name: Ethan C. Burns
   email: ethan.burns@yale.edu
