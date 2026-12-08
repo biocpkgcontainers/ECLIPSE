@@ -4,7 +4,7 @@ clonotypes of T cells possessing >2 or only 1 TCR chain. These populations of
 cells, which can represent >50% of cells in some samples, are not well 
 suited for traditional scTCR-seq analysis. By mapping chain pairings across the 
 sample and using the EM algorithm, ECLIPSE is able to predict chains lost to 
-sequencing dropout and discern between cells that have >2 TCR due to true  
+sequencing dropout and discern between cells that have >2 TCR due to true 
 biology vs. sequencing artifacts. Together this leads to larger clone sizes 
 and less cells without a clonotype assignment, allowing users to make best use 
 of their scTCR-seq data.
