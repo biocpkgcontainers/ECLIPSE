@@ -119,6 +119,10 @@ sceECLIPSE <- function(sce_object,
 
     seurat_obj <- SeuratObject::as.Seurat(sce_object, data = NULL)
 
+    if ("ident" %in% colnames(seurat_obj@meta.data)) {
+        seurat_obj$ident <- NULL
+    }
+
     seurat_object <- ECLIPSE(seurat_object = seurat_obj,
         contig_type = contig_type,
         contig_folder_paths = contig_folder_paths,

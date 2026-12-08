@@ -1,7 +1,11 @@
+# ECLIPSE 1.1.1
+
+* Updated README, scECLIPSE (to remove error), and package description
+
 # ECLIPSE 0.99.3
 
 * Added sceECLIPSE (a wrapper to use ECLIPSE with SingleCellExperiment objects) 
-* Changed all example data from an renal cell carcinoma to a COVID-19 dataset
+* Changed all example data from a renal cell carcinoma to a COVID-19 dataset
 
 # ECLIPSE 0.99.2
 

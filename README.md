@@ -1,5 +1,5 @@
 # ECLIPSE: Enhanced CLonotypic Inference via Prediction of Single-cell Expression
-ECLIPSE is a novel method of scTCR-seq analysis that can predict the 
+ECLIPSE is a Bioconductor package for scTCR-seq analysis that can predict the 
 clonotypes of T cells possessing >2 or only 1 TCR chain. These populations of 
 cells, which can represent >50% of cells in some samples, are not well 
 suited for traditional scTCR-seq analysis. By mapping chain pairings across the 
