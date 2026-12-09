@@ -1,4 +1,4 @@
-# ECLIPSE 1.1.1
+# ECLIPSE 1.0.1
 
 * Updated README, scECLIPSE (to remove error), and package description
 
